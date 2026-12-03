@@ -9,6 +9,7 @@ static const Key keys[] = {
   { MODKEY,                    XKB_KEY_s,                     spawn,            {.v = run_selectable_screenshot} },
   { MODKEY|WLR_MODIFIER_SHIFT, XKB_KEY_S,                     spawn,            {.v = run_fullscreen_screenshot} },
   { MODKEY,                    XKB_KEY_w,                     spawn,            {.v = run_wikiarch} },
+  { MODKEY|WLR_MODIFIER_ALT,   XKB_KEY_w,                     spawn,            {.v = run_next_wallpaper} },
   { MODKEY|WLR_MODIFIER_SHIFT, XKB_KEY_W,                     spawn,            {.v = run_toggle_eww} },
   { MODKEY,                    XKB_KEY_c,                     spawn,            {.v = run_color_picker} },
 
@@ -45,8 +46,8 @@ static const Key keys[] = {
 
 	{ MODKEY|WLR_MODIFIER_ALT,  XKB_KEY_k,                     incnmaster,       {.i = +1} },
 	{ MODKEY|WLR_MODIFIER_ALT,  XKB_KEY_j,                     incnmaster,       {.i = -1} },
-	{ MODKEY|WLR_MODIFIER_ALT,  XKB_KEY_l,                     setmfact,         {.f = -0.05f} },
-	{ MODKEY|WLR_MODIFIER_ALT,  XKB_KEY_h,                     setmfact,         {.f = +0.05f} },
+	{ MODKEY|WLR_MODIFIER_ALT,  XKB_KEY_l,                     setmfact,         {.f = +0.05f} },
+	{ MODKEY|WLR_MODIFIER_ALT,  XKB_KEY_h,                     setmfact,         {.f = -0.05f} },
 
 	{ MODKEY|WLR_MODIFIER_SHIFT, XKB_KEY_Return,                zoom,             {0} },
 	{ MODKEY,                    XKB_KEY_Tab,                   view,             {0} },

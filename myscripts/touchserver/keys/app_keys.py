@@ -1,4 +1,4 @@
-﻿# change them if its not correct in your system 🙏
+# change them if its not correct in your system 🙏
 
 appKeys ={
   "112":"KEY_F1",

@@ -1,4 +1,4 @@
-﻿#!/bin/sh
+#!/bin/sh
 
 rofi -show drun -theme ~/.config/rofi/rofi-blur/launcher.rasi
 

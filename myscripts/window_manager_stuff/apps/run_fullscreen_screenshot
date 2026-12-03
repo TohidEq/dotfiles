@@ -1,4 +1,4 @@
-﻿#!/bin/sh
+#!/bin/sh
 
 # ss location
 OUT=$(mktemp ~/Pictures/Screenshots/SS-Full-$(date +%Y-%m-%d-%H%M%S)-XXXXX.png)

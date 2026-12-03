@@ -13,7 +13,8 @@
   "indent_guides": {
     "background_coloring": "indent_aware"
   },
-  "proxy": "http://localhost:9910",
+  // "proxy": "http://localhost:9910",
+  "proxy": "http://localhost:9080",
   "theme_overrides": {
     "Flexoki Dark": {
       "syntax": {

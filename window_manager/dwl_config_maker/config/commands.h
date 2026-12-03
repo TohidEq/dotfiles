@@ -38,4 +38,5 @@ static const char *termcmd[]                    = { "kitty", NULL },
                   *run_restart_dwlb_eww[]       = { "run_restart_dwlb_eww", NULL },
                   *run_clipboard[]              = { "clapboard", NULL },
                   *run_reset_clipboard_history[]= { "run_reset_clipboard_history", NULL },
+                  *run_next_wallpaper[]         = { "run_next_wallpaper", NULL },
                   *run_emoji_picker[]           = { "wmoji", NULL };

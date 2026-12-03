@@ -46,5 +46,10 @@
     "unbind": {
       "ctrl-alt-b": "workspace::ToggleRightDock"
     }
+  },
+  {
+    "bindings": {
+      "ctrl-k ctrl-k": "workspace::ToggleVimMode"
+    }
   }
 ]

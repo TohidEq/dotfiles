@@ -1,4 +1,4 @@
-﻿#!/bin/sh
+#!/bin/sh
 
 cd $HOME/myworld/Applications/TS/teamspeak3-server_linux_amd64
 
