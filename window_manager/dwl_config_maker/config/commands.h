@@ -12,6 +12,7 @@ static const char *termcmd[]                    = { "kitty", NULL },
                   *bright_down[]                = { "run_brightness_down", NULL },
              /////////////////////////////////////////////////////////////////////////////
                   *menucmd[]                    = { "run_wmenu", NULL },
+                  *menucmd_commands[]           = { "run_wmenu_commands", NULL },
                   *run_powermenu[]              = { "run_powermenu", NULL },
                   *run_wlogout[]                = { "run_wlogout", NULL },
                   *run_rofi[]                   = { "run_rofi", NULL },

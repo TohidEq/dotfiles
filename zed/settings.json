@@ -7,14 +7,24 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
+  "always_treat_brackets_as_autoclosed": false,
+  "toolbar": {
+    "code_actions": false
+  },
+  "show_signature_help_after_edits": false,
+  "auto_signature_help": false,
+  "which_key": {
+    "enabled": false
+  },
+  "remove_trailing_whitespace_on_save": true,
   "inlay_hints": {
+    "enabled": false, // this is inline help im looking for
     "show_background": true
   },
   "indent_guides": {
     "background_coloring": "indent_aware"
   },
   // "proxy": "http://localhost:9910",
-  "proxy": "http://localhost:9080",
   "theme_overrides": {
     "Flexoki Dark": {
       "syntax": {
@@ -60,6 +70,9 @@
   "tab_size": 2,
   "base_keymap": "VSCode",
   "vim": {
+    "show_edit_predictions_in_normal_mode": false,
+    "gdefault": false,
+    "use_smartcase_find": false,
     "toggle_relative_line_numbers": true
   },
   "icon_theme": {

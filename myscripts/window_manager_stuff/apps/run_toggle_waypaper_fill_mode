@@ -1,0 +1,16 @@
+#!/usr/bin/env bash
+
+CONFIG="$HOME/.config/waypaper/config.ini"
+
+CURRENT=$(grep -m1 '^fill = ' "$CONFIG" | cut -d' ' -f3)
+
+if [[ "$CURRENT" == "fill" ]]; then
+    NEW="fit"
+else
+    NEW="fill"
+fi
+
+sed -i "s/^fill = .*/fill = $NEW/" "$CONFIG"
+
+notif_send 1 "Change Wallpaper Fill Mode" ">> '$CURRENT' => '$NEW'" "check"
+

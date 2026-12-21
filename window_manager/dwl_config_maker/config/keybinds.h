@@ -2,7 +2,8 @@ static const Key keys[] = {
 	/* Note that Shift changes certain key codes: 2 -> at, etc. */
 	/* modifier                  key                  function          argument */
 	{ MODKEY,                    XKB_KEY_d,                     spawn,            {.v = menucmd} },
-	{ MODKEY|WLR_MODIFIER_CTRL,  XKB_KEY_d,                     spawn,            {.v = run_rofi} },
+  { MODKEY|WLR_MODIFIER_CTRL,  XKB_KEY_d,                     spawn,            {.v = menucmd_commands} },
+	{ MODKEY|WLR_MODIFIER_SHIFT, XKB_KEY_d,                     spawn,            {.v = run_rofi} },
 	{ MODKEY,                    XKB_KEY_Return,                spawn,            {.v = termcmd} },
 	{ MODKEY,                    XKB_KEY_0,                     spawn,            {.v = run_powermenu} },
 	{ MODKEY|WLR_MODIFIER_CTRL,  XKB_KEY_0,                     spawn,            {.v = run_wlogout} },

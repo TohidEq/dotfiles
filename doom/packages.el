@@ -100,6 +100,8 @@
 
 
 (package! yuck-mode)
+;; MIPS assembly mode
+(package! mips-mode)
 
 
 
